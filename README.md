@@ -56,7 +56,7 @@
 
 <!-- Cloud Providers -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="amazonwebservices logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/amazon-web-services.svg" height="40" alt="amazonwebservices logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
   <img width="12" />
@@ -160,13 +160,13 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mostafa-wael&label=Profile%20views&color=077777&style=flat" alt="mostafa-wael" />
   <img src="https://img.shields.io/github/followers/mostafa-wael?label=Followers&style=flat&logo=github&color=yellow" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github-star-counter.workers.dev/user/mostafa-wael&query=$.stars&label=GitHub%20Stars&style=flat&logo=github&color=blue" alt="GitHub Stars" />
+  <img src="https:&#47;&#47;img.shields.io&#47;github&#47;stars&#47;Mostafa-wael?label=GitHub%20Stars&style=flat&logo=github&color=blue" alt="GitHub Stars" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mostafa-wael&query=$.public_repos&label=Public%20Repositories&style=flat&logo=github&color=green" alt="Public Repositories" />
 </p>
 <!-- Ranks -->
 <p align="center">
 <a href="https://stackoverflow.com/users/14043328/mostafa-wael" target="_blank" ><img src="https://stackoverflow.com/users/flair/14043328.png?theme=dark" width="220" height="58" alt="Mostafa Wael"></a>
-<a href="https://stackexchange.com/users/19219119/mostafawael"><img src="https://stackexchange.com/users/flair/19219119.png?theme=dark" width="208" height="58" alt="profile for MostafaWael on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="profile for MostafaWael on Stack Exchange, a network of free, community-driven Q&amp;A sites" /></a>
+<a href="https://stackexchange.com/users/19219119/mostafawael"><img src="https://stackexchange.com/users/flair/19219119.png?theme=dark" width="208" height="58" alt=" profile for MostafaWael on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="profile for MostafaWael on Stack Exchange, a network of free, community-driven Q&amp; A sites" /></a>
 </p>
 <!-- Snake -->
 <p align="center"><img src="https://raw.githubusercontent.com/Mostafa-wael/Mostafa-wael/output/snake.svg" alt="snake" /></p>
